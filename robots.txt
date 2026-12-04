@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://winkyrat.github.io/stardewatlas/sitemap.xml
